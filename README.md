@@ -4,6 +4,8 @@
 
 > Turn thousands of noisy support tickets, app reviews, and error logs into early outage alerts, impact-ranked clusters, and **zero-hallucination** Jira/GitHub bug reports.
 
+![SignalPulse AI Dashboard Preview](docs/dashboard-preview.png)
+
 ---
 
 ## Why SignalPulse AI?
