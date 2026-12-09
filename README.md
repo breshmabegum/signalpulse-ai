@@ -6,6 +6,8 @@
 
 ![SignalPulse AI Dashboard Preview](docs/dashboard-preview.png)
 
+> 🎥 **[Watch Full Walkthrough Demo Video (MP4, 2.95 MB)](docs/signalpulse-demo.mp4)** — Live demonstration of quiet-baseline verification, outage spike detection, citation-verified Jira drafts, and automated ML/LLM eval benchmarks.
+
 ---
 
 ## Why SignalPulse AI?
